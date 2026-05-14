@@ -1,0 +1,11 @@
+# TecnoKing - Front Controller rewrite rules
+# Envía todas las solicitudes no estáticas a index.php
+RewriteEngine On
+RewriteBase /tecnoking/
+
+# No reescribir archivos reales ni directorios
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirigir todo lo demás al front controller
+RewriteRule ^.*$ index.php [L,QSA]
