@@ -1,6 +1,5 @@
 <!-- ====== HERO SECTION ====== -->
 <section class="tk-hero" id="hero">
-    <div class="tk-hero-overlay"></div>
     <div class="tk-hero-particles" id="particles"></div>
 
     <div class="container position-relative z-2">
@@ -15,7 +14,7 @@
 
                 <h1 class="tk-hero-title" data-aos="fade-up" data-aos-delay="100">
                     Tu equipo en las
-                    <span class="tk-gold-text tk-glitch" data-text="mejores manos">mejores manos</span>
+                    <span class="tk-glitch" data-text="mejores manos">mejores manos</span>
                 </h1>
 
                 <p class="tk-hero-subtitle" data-aos="fade-up" data-aos-delay="200">
@@ -34,24 +33,25 @@
                 </div>
 
                 <div class="tk-hero-cta d-flex flex-wrap gap-3" data-aos="fade-up" data-aos-delay="400">
-                    <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-gold btn-lg">
+                    <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-yellow btn-lg">
                         <i class="bi bi-grid-fill me-2"></i>Ver Servicios
                     </a>
                     <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank"
-                       class="btn tk-btn-outline btn-lg">
+                       class="btn tk-btn-whatsapp btn-lg">
                         <i class="bi bi-whatsapp me-2"></i>WhatsApp
                     </a>
                 </div>
             </div>
 
-            <!-- Logo animado -->
             <div class="col-lg-5 col-xl-6 d-none d-lg-flex justify-content-center"
-                 data-aos="zoom-in" data-aos-delay="300">
+                data-aos="zoom-in" data-aos-delay="300">
                 <div class="tk-hero-logo-wrap">
                     <div class="tk-hero-glow"></div>
-                    <img src="<?= SITE_URL ?>/public/images/logo-tk-presentacion.png"
-                         alt="TecnoKing"
-                         class="tk-hero-logo img-fluid">
+                    <div class="tk-hero-logo-box">
+                        <img src="<?= SITE_URL ?>/public/images/logo_tk.jpg" 
+                            alt="TecnoKing" 
+                            class="tk-hero-logo-img">
+                    </div>
                 </div>
             </div>
 
@@ -89,7 +89,7 @@
 
         <div class="tk-section-header text-center mb-5" data-aos="fade-up">
             <span class="tk-section-badge">Lo que hacemos</span>
-            <h2 class="tk-section-title">Nuestros <span class="tk-gold-text">Servicios</span></h2>
+            <h2 class="tk-section-title">Nuestros <span class="text-yellow">Servicios</span></h2>
             <p class="tk-section-subtitle">
                 Soluciones tecnológicas completas para personas y empresas
             </p>
@@ -107,7 +107,7 @@
                     <p class="tk-service-desc"><?= htmlspecialchars($service['description']) ?></p>
                     <ul class="tk-service-items">
                         <?php foreach ($service['items'] as $item): ?>
-                        <li><i class="bi bi-check2-circle text-gold me-2"></i><?= htmlspecialchars($item) ?></li>
+                        <li><i class="bi bi-check2-circle me-2"></i><?= htmlspecialchars($item) ?></li>
                         <?php endforeach; ?>
                     </ul>
                     <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank"
@@ -124,16 +124,15 @@
 
 <!-- ====== CTA SECTION ====== -->
 <section class="tk-cta-section">
-    <div class="tk-cta-overlay"></div>
     <div class="container position-relative z-2 text-center" data-aos="zoom-in">
         <h2 class="tk-cta-title">¿Listo para solucionar tu problema?</h2>
-        <p class="tk-cta-sub">Contactanos ahora y recibe atención personalizada</p>
+        <p class="tk-cta-sub">Contáctanos ahora y recibe atención personalizada</p>
         <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
             <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank"
-               class="btn tk-btn-gold btn-lg">
+               class="btn tk-btn-whatsapp btn-lg">
                 <i class="bi bi-whatsapp me-2"></i><?= SITE_PHONE ?>
             </a>
-            <a href="mailto:<?= SITE_EMAIL ?>" class="btn tk-btn-outline btn-lg">
+            <a href="mailto:<?= SITE_EMAIL ?>" class="btn tk-btn-outline-light btn-lg">
                 <i class="bi bi-envelope-fill me-2"></i>Enviar Email
             </a>
         </div>

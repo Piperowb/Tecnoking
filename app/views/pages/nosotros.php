@@ -29,12 +29,12 @@
                 <h2 class="tk-section-title mb-4">
                     Tecnología al alcance <span class="tk-gold-text">de todos</span>
                 </h2>
-                <p class="mb-3" style="color: var(--tk-gray-light); line-height: 1.8;">
+                <p class="mb-3" style="color: var(--tk-text-secondary); line-height: 1.8;">
                     <strong class="text-gold">TecnoKing</strong> nació con la convicción de que la tecnología no debe ser un obstáculo,
                     sino una herramienta poderosa al servicio de las personas y las empresas.
                     Ofrecemos soluciones reales, honestas y a precios justos.
                 </p>
-                <p style="color: var(--tk-gray); line-height: 1.8;">
+                <p style="color: var(--tk-text-secondary); line-height: 1.8;">
                     Desde Cali, atendemos a clientes particulares y empresas con el mismo nivel
                     de compromiso y profesionalismo, sin importar el tamaño del proyecto.
                 </p>
@@ -42,7 +42,7 @@
                     <div class="col-6">
                         <div class="tk-mision-card">
                             <i class="bi bi-bullseye text-gold mb-2 d-block fs-4"></i>
-                            <h5 style="font-family: var(--tk-font-title); color: var(--tk-white);">Misión</h5>
+                            <h5 style="font-family: var(--tk-font-title); color: var(--tk-dark);">Misión</h5>
                             <p class="small mb-0">
                                 Brindar un buen servicio de soporte técnico y creación de páginas web especializado a empresas,
                                 impulsando su innovación y crecimiento.
@@ -52,7 +52,7 @@
                     <div class="col-6">
                         <div class="tk-mision-card">
                             <i class="bi bi-eye-fill text-gold mb-2 d-block fs-4"></i>
-                            <h5 style="font-family: var(--tk-font-title); color: var(--tk-white);">Visión</h5>
+                            <h5 style="font-family: var(--tk-font-title); color: var(--tk-dark);">Visión</h5>
                             <p class="small mb-0">
                                 En el año 2027, ser una empresa referente y reconocida por la calidad de nuestro soporte y
                                 desarrollo web, que garantiza la productividad y el crecimiento de nuestros clientes,
@@ -81,7 +81,7 @@
 </section>
 
 <!-- ====== EQUIPO ====== -->
-<section class="py-5" style="background: var(--tk-dark-2);">
+<section class="py-5 tk-section-team">
     <div class="container">
         <div class="tk-section-header text-center mb-5" data-aos="fade-up">
             <span class="tk-section-badge">Las personas detrás</span>
@@ -136,7 +136,7 @@
                 </div>
 
                 <!-- Skills -->
-                <h5 class="mb-3" style="font-family: var(--tk-font-title); color: var(--tk-white); letter-spacing: .05em;">
+                <h5 class="mb-3 tk-on-dark-heading" style="letter-spacing: .05em;">
                     <i class="bi bi-lightning-charge-fill text-gold me-2"></i>Habilidades
                 </h5>
                 <div class="tk-skills-grid">
@@ -159,7 +159,7 @@
 </section>
 
 <!-- ====== VALORES ====== -->
-<section class="py-5">
+<section class="py-5 tk-section-values">
     <div class="container">
         <div class="tk-section-header text-center mb-5" data-aos="fade-up">
             <span class="tk-section-badge">Lo que nos mueve</span>
@@ -183,7 +183,7 @@
 </section>
 
 <!-- ====== TIMELINE ====== -->
-<section class="py-5" style="background: var(--tk-dark-2);">
+<section class="py-5 tk-section-timeline">
     <div class="container">
         <div class="tk-section-header text-center mb-5" data-aos="fade-up">
             <span class="tk-section-badge">Nuestra historia</span>
@@ -220,7 +220,7 @@
             <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank" class="btn tk-btn-gold btn-lg">
                 <i class="bi bi-whatsapp me-2"></i>Contáctanos
             </a>
-            <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-outline btn-lg">
+            <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-outline-light btn-lg">
                 <i class="bi bi-grid-fill me-2"></i>Ver Servicios
             </a>
         </div>

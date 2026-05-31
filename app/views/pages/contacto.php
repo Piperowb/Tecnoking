@@ -62,7 +62,7 @@
                             <a href="mailto:<?= SITE_EMAIL ?>" class="tk-service-btn mt-3">
                                 <?= SITE_EMAIL ?>
                             </a>
-                            <p class="mt-2" style="color: var(--tk-gray); font-size: .95rem;">
+                            <p class="mt-2" style="color: var(--tk-text-secondary); font-size: .93rem;">
                                 <a href="mailto:<?= SITE_EMAIL_ALT ?>" class="text-gold"><?= SITE_EMAIL_ALT ?></a>
                             </p>
                         </div>
@@ -78,7 +78,7 @@
                                     <p>Visítanos o escríbenos desde esta dirección:</p>
                                 </div>
                             </div>
-                            <p class="mt-2" style="color: var(--tk-gray); font-size: .95rem;">
+                            <p class="mt-2" style="color: var(--tk-text-secondary); font-size: .93rem;">
                                 <a href="https://www.google.com/maps/search/?api=1&query=<?= urlencode(SITE_ADDRESS) ?>"
                                    target="_blank" rel="noopener noreferrer">
                                     <?= SITE_ADDRESS ?>

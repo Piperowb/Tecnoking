@@ -1,7 +1,6 @@
 /**
  * TecnoKing - Main JS
  * jQuery 3.7 + Vanilla ES2022
- * Módulos: Navbar, ScrollReveal, Particles, Counters, Banda
  */
 
 'use strict';
@@ -9,17 +8,15 @@
 // ── Namespace global ──
 const TK = {
 
-    // ── INIT ──
     init() {
         this.navbar();
         this.scrollReveal();
         this.particles();
         this.counters();
         this.smoothScroll();
-        console.log('%cTecnoKing ⚡ Loaded', 'color: #D3A648; font-weight: bold; font-size: 14px;');
+        console.log('%cTecnoKing ⚡ Loaded (Dark Edition)', 'color: #FFE600; font-weight: bold; font-size: 14px;');
     },
 
-    // ── NAVBAR: scroll effect + active state ──
     navbar() {
         const $nav = $('#mainNav');
 
@@ -31,7 +28,6 @@ const TK = {
             }
         });
 
-        // Cerrar menú móvil al hacer clic en un link
         $('.tk-nav-link').on('click', function () {
             const $collapse = $('#navMenu');
             if ($collapse.hasClass('show')) {
@@ -40,7 +36,6 @@ const TK = {
         });
     },
 
-    // ── SCROLL REVEAL (IntersectionObserver nativo) ──
     scrollReveal() {
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
@@ -60,7 +55,6 @@ const TK = {
         document.querySelectorAll('[data-aos]').forEach(el => observer.observe(el));
     },
 
-    // ── PARTICLES (partículas doradas en hero) ──
     particles() {
         const container = document.getElementById('particles');
         if (!container) return;
@@ -71,7 +65,6 @@ const TK = {
             const p = document.createElement('div');
             p.className = 'tk-particle';
 
-            // Propiedades aleatorias
             const size   = Math.random() * 3 + 1;
             const left   = Math.random() * 100;
             const delay  = Math.random() * 10;
@@ -91,7 +84,6 @@ const TK = {
         }
     },
 
-    // ── COUNTERS animados (stats section) ──
     counters() {
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
@@ -130,7 +122,6 @@ const TK = {
         document.querySelectorAll('.tk-stat-number').forEach(el => observer.observe(el));
     },
 
-    // ── SMOOTH SCROLL para anchors ──
     smoothScroll() {
         $('a[href^="#"]').on('click', function (e) {
             const target = $(this.getAttribute('href'));
@@ -144,5 +135,4 @@ const TK = {
     }
 };
 
-// ── Esperar a que jQuery y el DOM estén listos ──
 $(document).ready(() => TK.init());

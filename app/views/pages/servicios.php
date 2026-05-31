@@ -167,7 +167,7 @@
             <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank" class="btn tk-btn-gold btn-lg">
                 <i class="bi bi-whatsapp me-2"></i><?= SITE_PHONE ?>
             </a>
-            <a href="mailto:<?= SITE_EMAIL ?>" class="btn tk-btn-outline btn-lg">
+            <a href="mailto:<?= SITE_EMAIL ?>" class="btn tk-btn-outline-light btn-lg">
                 <i class="bi bi-envelope-fill me-2"></i>Enviar Email
             </a>
         </div>

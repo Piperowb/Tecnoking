@@ -11,6 +11,7 @@ define('CONFIG_PATH', ROOT . '/config');
 
 // Cargar configuración y autoloader
 require_once APP_PATH . '/core/Autoloader.php';
+require_once CONFIG_PATH . '/config.php';
 require_once APP_PATH . '/core/Router.php';
 
 // Iniciar la aplicación

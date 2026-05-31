@@ -117,14 +117,14 @@
         <!-- Mensaje sin resultados -->
         <div class="text-center py-5 d-none" id="noResults">
             <i class="bi bi-folder-x text-gold" style="font-size: 3rem;"></i>
-            <p class="mt-3" style="color: var(--tk-gray);">No hay proyectos en esta categoría aún.</p>
+            <p class="mt-3" style="color: var(--tk-text-secondary);">No hay proyectos en esta categoría aún.</p>
         </div>
 
     </div>
 </section>
 
 <!-- ====== TECNOLOGÍAS QUE USAMOS ====== -->
-<section class="py-5" style="background: var(--tk-dark-2);">
+<section class="py-5 tk-section-tech">
     <div class="container">
         <div class="tk-section-header text-center mb-5" data-aos="fade-up">
             <span class="tk-section-badge">Stack tecnológico</span>
@@ -158,7 +158,7 @@
                 <div class="row g-3" data-aos="fade-up" data-aos-delay="100">
                     <div class="col-md-6">
                         <div class="tk-section-card py-4 px-4 mb-4">
-                            <h4 class="tk-section-title mb-3" style="font-size:1.2rem;">Lenguajes</h4>
+                            <h4 class="tk-section-title mb-3 tk-on-dark-title" style="font-size:1.2rem;">Lenguajes</h4>
                             <div class="tk-tech-grid">
                                 <?php foreach ($techsLanguages as $tech): ?>
                                 <div class="tk-tech-item">
@@ -171,7 +171,7 @@
                     </div>
                     <div class="col-md-6">
                         <div class="tk-section-card py-4 px-4 mb-4">
-                            <h4 class="tk-section-title mb-3" style="font-size:1.2rem;">Frameworks, APIs y Servicios</h4>
+                            <h4 class="tk-section-title mb-3 tk-on-dark-title" style="font-size:1.2rem;">Frameworks, APIs y Servicios</h4>
                             <div class="tk-tech-grid">
                                 <?php foreach ($techsFrameworks as $tech): ?>
                                 <div class="tk-tech-item">
@@ -198,7 +198,7 @@
             <a href="https://wa.me/57<?= SITE_PHONE ?>?text=Hola%2C%20quiero%20hablar%20sobre%20un%20proyecto" target="_blank" class="btn tk-btn-gold btn-lg">
                 <i class="bi bi-whatsapp me-2"></i>Hablar sobre mi proyecto
             </a>
-            <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-outline btn-lg">
+            <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-outline-light btn-lg">
                 <i class="bi bi-grid-fill me-2"></i>Ver Servicios
             </a>
         </div>

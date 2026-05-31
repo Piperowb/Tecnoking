@@ -14,4 +14,4 @@ define('SITE_PHONE', '3137780727');
 define('SITE_EMAIL', 'tecnoking724@gmail.com');
 define('SITE_EMAIL_ALT', 'comercial.tecnoking24@gmail.com');
 define('SITE_ADDRESS', 'Carrera 99 # 2 - 140');
-define('SITE_INSTAGRAM', 'TecnoKing');
+define('SITE_INSTAGRAM', 'tecnoking2024');
