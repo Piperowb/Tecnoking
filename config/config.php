@@ -9,7 +9,7 @@ define('MODELS_PATH', APP_PATH . '/models');
 
 // Configuración general del sitio
 define('SITE_NAME', 'TecnoKing');
-define('SITE_URL', 'http://localhost/tecnoking');
+define('SITE_URL', 'https://tecnoking.org');
 define('SITE_PHONE', '3137780727');
 define('SITE_EMAIL', 'tecnoking724@gmail.com');
 define('SITE_EMAIL_ALT', 'comercial.tecnoking24@gmail.com');
