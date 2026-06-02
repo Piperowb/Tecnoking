@@ -91,8 +91,8 @@
                 <div class="tk-contact-cta text-center mt-5" data-aos="zoom-in" data-aos-delay="400">
                     <h3>¿Listo para empezar?</h3>
                     <p>Cuéntanos tu necesidad y te responderemos en breve.</p>
-                    <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank" class="btn tk-btn-gold btn-lg mt-3">
-                        <i class="bi bi-whatsapp me-2"></i>Contactar por WhatsApp
+                    <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank" class="btn tk-btn-whatsapp btn-lg">
+                        <i class="bi bi-whatsapp"></i> WhatsApp
                     </a>
                 </div>
             </div>

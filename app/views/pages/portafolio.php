@@ -195,46 +195,12 @@
         <h2 class="tk-cta-title">¿Tienes un proyecto en mente?</h2>
         <p class="tk-cta-sub">Cuéntanos tu idea y construyamos juntos la solución</p>
         <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
-            <a href="https://wa.me/57<?= SITE_PHONE ?>?text=Hola%2C%20quiero%20hablar%20sobre%20un%20proyecto" target="_blank" class="btn tk-btn-gold btn-lg">
-                <i class="bi bi-whatsapp me-2"></i>Hablar sobre mi proyecto
+            <a href="https://wa.me/57<?= SITE_PHONE ?>?text=Hola%2C%20quiero%20hablar%20sobre%20un%20proyecto" target="_blank" class="btn tk-btn-whatsapp btn-lg">
+                <i class="bi bi-whatsapp"></i> WhatsApp
             </a>
-            <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-outline-light btn-lg">
+            <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-yellow btn-lg">
                 <i class="bi bi-grid-fill me-2"></i>Ver Servicios
             </a>
         </div>
     </div>
 </section>
-
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-    const btns     = document.querySelectorAll('.tk-filter-btn');
-    const items    = document.querySelectorAll('.tk-portfolio-item');
-    const noResult = document.getElementById('noResults');
-
-    btns.forEach(btn => {
-        btn.addEventListener('click', function () {
-            btns.forEach(b => b.classList.remove('active'));
-            this.classList.add('active');
-
-            const filter = this.dataset.filter;
-            let visible  = 0;
-
-            items.forEach(item => {
-                if (filter === 'todos' || item.dataset.category === filter) {
-                    item.style.display = '';
-                    setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'translateY(0)'; }, 10);
-                    visible++;
-                } else {
-                    item.style.opacity = '0';
-                    item.style.transform = 'translateY(10px)';
-                    setTimeout(() => { item.style.display = 'none'; }, 300);
-                }
-            });
-
-            setTimeout(() => {
-                noResult.classList.toggle('d-none', visible > 0);
-            }, 350);
-        });
-    });
-});
-</script>

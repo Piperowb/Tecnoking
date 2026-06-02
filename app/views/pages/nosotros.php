@@ -24,7 +24,7 @@
 <section class="py-5">
     <div class="container">
         <div class="row g-4 align-items-center">
-            <div class="col-lg-6" data-aos="fade-right">
+            <div class="col-lg-12" data-aos="fade-right">
                 <span class="tk-section-badge d-block mb-3">Nuestra razón de ser</span>
                 <h2 class="tk-section-title mb-4">
                     Tecnología al alcance <span class="tk-gold-text">de todos</span>
@@ -39,7 +39,7 @@
                     de compromiso y profesionalismo, sin importar el tamaño del proyecto.
                 </p>
                 <div class="row g-3 mt-2">
-                    <div class="col-6">
+                    <div class="col-12 col-md-6">
                         <div class="tk-mision-card">
                             <i class="bi bi-bullseye text-gold mb-2 d-block fs-4"></i>
                             <h5 style="font-family: var(--tk-font-title); color: var(--tk-dark);">Misión</h5>
@@ -49,7 +49,7 @@
                             </p>
                         </div>
                     </div>
-                    <div class="col-6">
+                    <div class="col-12 col-md-6">
                         <div class="tk-mision-card">
                             <i class="bi bi-eye-fill text-gold mb-2 d-block fs-4"></i>
                             <h5 style="font-family: var(--tk-font-title); color: var(--tk-dark);">Visión</h5>
@@ -62,25 +62,11 @@
                     </div>
                 </div>
             </div>
-
-            <!-- Stats -->
-            <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
-                <div class="row g-3">
-                    <?php foreach ($stats as $i => $stat): ?>
-                    <div class="col-6">
-                        <div class="tk-nosotros-stat" data-aos="zoom-in" data-aos-delay="<?= $i * 80 ?>">
-                            <div class="tk-stat-number"><?= htmlspecialchars($stat['number']) ?></div>
-                            <div class="tk-stat-label"><?= htmlspecialchars($stat['label']) ?></div>
-                        </div>
-                    </div>
-                    <?php endforeach; ?>
-                </div>
-            </div>
         </div>
     </div>
 </section>
 
-<!-- ====== EQUIPO ====== -->
+<!-- ====== EQUIPO (GRID DE TARJETAS CON FOTO) ====== -->
 <section class="py-5 tk-section-team">
     <div class="container">
         <div class="tk-section-header text-center mb-5" data-aos="fade-up">
@@ -89,72 +75,59 @@
             <div class="tk-divider"><span></span><i class="bi bi-shield-fill"></i><span></span></div>
         </div>
 
-        <?php foreach ($team as $i => $member): ?>
-        <div class="row g-5 align-items-center <?= $i > 0 ? 'mt-4' : '' ?>">
-            <!-- Avatar -->
-            <div class="col-lg-4 text-center" data-aos="fade-right">
-                <div class="tk-team-avatar-wrap">
-                    <?php if ($member['avatar']): ?>
-                        <img src="<?= SITE_URL ?>/public/images/team/<?= $member['avatar'] ?>"
-                             alt="<?= htmlspecialchars($member['name']) ?>"
-                             class="tk-team-avatar">
-                    <?php else: ?>
-                        <div class="tk-team-avatar-placeholder">
-                            <span><?= htmlspecialchars($member['initials']) ?></span>
-                        </div>
-                    <?php endif; ?>
-                    <div class="tk-team-glow"></div>
-                </div>
-                <!-- Contacto directo -->
-                <div class="tk-team-socials mt-3">
-                    <?php foreach ($member['socials'] as $social): ?>
-                    <a href="<?= $social['url'] ?>" target="_blank"
-                       class="tk-social-btn" title="<?= $social['label'] ?>">
-                        <i class="bi <?= $social['icon'] ?>"></i>
-                    </a>
-                    <?php endforeach; ?>
-                </div>
-            </div>
-
-            <!-- Info -->
-            <div class="col-lg-8" data-aos="fade-left" data-aos-delay="100">
-                <div class="tk-team-badge mb-2">Desarrollador Líder</div>
-                <h3 class="tk-team-name"><?= htmlspecialchars($member['name']) ?></h3>
-                <p class="tk-team-role text-gold mb-3"><?= htmlspecialchars($member['role']) ?></p>
-                <p class="tk-team-bio mb-4"><?= htmlspecialchars($member['bio']) ?></p>
-
-                <!-- Contacto info -->
-                <div class="d-flex flex-wrap gap-3 mb-4">
-                    <a href="mailto:<?= $member['email'] ?>" class="tk-contact-pill">
-                        <i class="bi bi-envelope-fill me-2 text-gold"></i>
-                        <?= htmlspecialchars($member['email']) ?>
-                    </a>
-                    <a href="tel:+57<?= $member['phone'] ?>" class="tk-contact-pill">
-                        <i class="bi bi-telephone-fill me-2 text-gold"></i>
-                        <?= htmlspecialchars($member['phone']) ?>
-                    </a>
-                </div>
-
-                <!-- Skills -->
-                <h5 class="mb-3 tk-on-dark-heading" style="letter-spacing: .05em;">
-                    <i class="bi bi-lightning-charge-fill text-gold me-2"></i>Habilidades
-                </h5>
-                <div class="tk-skills-grid">
-                    <?php foreach ($member['skills'] as $skill): ?>
-                    <div class="tk-skill-item mb-3">
-                        <div class="d-flex justify-content-between mb-1">
-                            <span class="tk-skill-name"><?= htmlspecialchars($skill['name']) ?></span>
-                            <span class="tk-skill-pct text-gold"><?= $skill['level'] ?>%</span>
-                        </div>
-                        <div class="tk-skill-bar">
-                            <div class="tk-skill-fill" style="width: 0%" data-width="<?= $skill['level'] ?>%"></div>
-                        </div>
+        <div class="row g-4">
+            <?php foreach ($team as $member): ?>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="tk-team-card h-100">
+                    
+                    <!-- Imagen (foto) -->
+                    <div class="tk-team-avatar-wrapper">
+                        <?php 
+                        // Construir nombre de archivo basado en el ID o en el nombre (puedes ajustarlo)
+                        $imageName = '';
+                        switch($member['id']) {
+                            case 1: $imageName = 'perfil'; break;
+                            case 2: $imageName = 'perfil'; break;
+                            default: $imageName = 'default';
+                        }
+                        $imagePath = SITE_URL . '/public/images/team/' . $imageName . '.jpg';
+                        ?>
+                        <?php if (file_exists($_SERVER['DOCUMENT_ROOT'] . '/public/images/team/' . $imageName . '.jpg')): ?>
+                            <img src="<?= $imagePath ?>" 
+                                 alt="<?= htmlspecialchars($member['name']) ?>" 
+                                 class="tk-team-photo">
+                        <?php else: ?>
+                            <div class="tk-team-avatar-circle">
+                                <span><?= htmlspecialchars($member['initials']) ?></span>
+                            </div>
+                        <?php endif; ?>
                     </div>
-                    <?php endforeach; ?>
+
+                    <!-- Información -->
+                    <h3 class="tk-team-name"><?= htmlspecialchars($member['name']) ?></h3>
+                    <p class="tk-team-role"><?= htmlspecialchars($member['role']) ?></p>
+                    <p class="tk-team-bio"><?= htmlspecialchars($member['bio']) ?></p>
+
+                    <!-- Contacto rápido -->
+                    <div class="tk-team-contact">
+                        <a href="mailto:<?= $member['email'] ?>" class="tk-contact-icon" title="Email">
+                            <i class="bi bi-envelope-fill"></i>
+                        </a>
+                        <a href="https://wa.me/57<?= $member['phone'] ?>" target="_blank" class="tk-contact-icon" title="WhatsApp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                        <?php foreach ($member['socials'] as $social): ?>
+                            <?php if ($social['icon'] !== 'bi-envelope-fill' && $social['icon'] !== 'bi-whatsapp'): ?>
+                            <a href="<?= $social['url'] ?>" target="_blank" class="tk-contact-icon" title="<?= $social['label'] ?>">
+                                <i class="bi <?= $social['icon'] ?>"></i>
+                            </a>
+                            <?php endif; ?>
+                        <?php endforeach; ?>
+                    </div>
                 </div>
             </div>
+            <?php endforeach; ?>
         </div>
-        <?php endforeach; ?>
     </div>
 </section>
 
@@ -217,10 +190,10 @@
         <h2 class="tk-cta-title">¿Quieres trabajar con nosotros?</h2>
         <p class="tk-cta-sub">Estamos listos para atenderte y resolver cualquier desafío tecnológico</p>
         <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
-            <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank" class="btn tk-btn-gold btn-lg">
-                <i class="bi bi-whatsapp me-2"></i>Contáctanos
+            <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank" class="btn tk-btn-whatsapp btn-lg">
+                <i class="bi bi-whatsapp"></i> Contáctanos
             </a>
-            <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-outline-light btn-lg">
+            <a href="<?= SITE_URL ?>/servicios" class="btn tk-btn-yellow btn-lg">
                 <i class="bi bi-grid-fill me-2"></i>Ver Servicios
             </a>
         </div>

@@ -15,29 +15,32 @@ class TeamModel
         return [
             [
                 'id'         => 1,
-                'name'       => 'Germán Felipe Rodríguez Beltrán',
-                'role'       => 'Desarrollador Líder & Fundador',
-                'bio'        => 'Apasionado por la tecnología y el desarrollo de software. Especialista en mantenimiento de equipos, desarrollo web full-stack y soluciones empresariales con SharePoint 365. Comprometido con brindar soluciones tecnológicas de calidad a cada cliente.',
-                'email'      => 'gfrodriguezb.210812@gmail.com',
-                'phone'      => '3194929976',
-                'skills'     => [
-                    ['name' => 'PHP / MVC',       'level' => 90],
-                    ['name' => 'JavaScript',      'level' => 88],
-                    ['name' => 'Bootstrap / CSS', 'level' => 92],
-                    ['name' => 'jQuery',          'level' => 85],
-                    ['name' => 'SharePoint 365',  'level' => 80],
-                    ['name' => 'Mantenimiento PC','level' => 95],
-                ],
+                'name'       => 'Christian David Lucio',
+                'role'       => 'Presidente',
+                'bio'        => 'Lidera la estrategia y visión de TecnoKing, asegurando el crecimiento y la excelencia en cada proyecto.',
+                'email'      => 'christian.lucio@tecnoking.org',
+                'phone'      => '3137780727',
+                'initials'   => 'CL',
                 'socials'    => [
-                    ['icon' => 'bi-envelope-fill',  'url' => 'mailto:gfrodriguezb.210812@gmail.com', 'label' => 'Email'],
-                    ['icon' => 'bi-whatsapp',        'url' => 'https://wa.me/573194929976',           'label' => 'WhatsApp'],
+                    ['icon' => 'bi-envelope-fill', 'url' => 'mailto:christian.lucio@tecnoking.org', 'label' => 'Email'],
+                    ['icon' => 'bi-whatsapp', 'url' => 'https://wa.me/573137780727', 'label' => 'WhatsApp'],
                 ],
-                'avatar'     => null, // Se reemplaza con foto real cuando esté disponible
+            ],
+            [
+                'id'         => 2,
+                'name'       => 'Germán Felipe Rodríguez',
+                'role'       => 'Líder de Desarrollo',
+                'bio'        => 'Especialista en desarrollo web full-stack, mantenimiento de equipos y soluciones empresariales. Garantiza la calidad técnica de cada proyecto.',
+                'email'      => 'german.rodriguez@tecnoking.org',
+                'phone'      => '3194929976',
                 'initials'   => 'GR',
+                'socials'    => [
+                    ['icon' => 'bi-envelope-fill', 'url' => 'mailto:german.rodriguez@tecnoking.org', 'label' => 'Email'],
+                    ['icon' => 'bi-whatsapp', 'url' => 'https://wa.me/573194929976', 'label' => 'WhatsApp'],
+                ],
             ],
         ];
     }
-
     /**
      * Valores corporativos de TecnoKing
      */

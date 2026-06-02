@@ -14,11 +14,11 @@
 
             <!-- Toggler móvil -->
             <button class="navbar-toggler tk-toggler" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#navMenu"
-                    aria-controls="navMenu" aria-expanded="false"
-                    aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon tk-toggler-icon"></span>
-            </button>
+                data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
             <!-- Menú -->
             <div class="collapse navbar-collapse" id="navMenu">

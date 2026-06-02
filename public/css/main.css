@@ -191,25 +191,65 @@ img { max-width: 100%; display: block; }
     color: #000 !important;
 }
 
-/* Botón WhatsApp — verde */
+/* ============================================================
+   BOTÓN WHATSAPP - ESTILO POR DEFECTO (Icono blanco)
+   ============================================================ */
+
 .tk-btn-whatsapp {
-    background: #25D366;
-    color: #fff !important;
+    background: #25D366 !important;
+    color: #FFFFFF !important;
+    border: none;
     font-family: var(--tk-font-title);
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     font-weight: 700;
     letter-spacing: 0.07em;
     text-transform: uppercase;
     border-radius: var(--tk-r);
-    padding: 0.55rem 1.3rem;
-    transition: var(--tk-transition);
-    border: none;
+    padding: 0.6rem 1.4rem;
+    transition: all 0.25s ease;
+    box-shadow: 0 3px 14px rgba(37, 211, 102, 0.3);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 }
+
+.tk-btn-whatsapp i {
+    color: #FFFFFF !important;
+    font-size: 1.1rem;
+}
+
 .tk-btn-whatsapp:hover {
-    background: #20BA5A;
+    background: #20BA5A !important;
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
-    color: #fff !important;
+    box-shadow: 0 8px 28px rgba(37, 211, 102, 0.45);
+    color: #FFFFFF !important;
+}
+
+.tk-btn-whatsapp:hover i {
+    color: #FFFFFF !important;
+    transform: scale(1.05);
+}
+
+.tk-btn-whatsapp:active,
+.tk-btn-whatsapp:focus {
+    background: #1DA15A !important;
+    color: #FFFFFF !important;
+}
+
+.tk-btn-whatsapp:active i,
+.tk-btn-whatsapp:focus i {
+    color: #FFFFFF !important;
+}
+
+/* Versión large */
+.tk-btn-whatsapp.btn-lg {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+}
+
+.tk-btn-whatsapp.btn-lg i {
+    font-size: 1.2rem;
 }
 
 /* Botón outline claro (para fondos oscuros) */
@@ -248,42 +288,110 @@ img { max-width: 100%; display: block; }
 .tk-navbar.scrolled .tk-brand-text {
     font-size: 1.2rem;
 }
-
-/* Toggler */
 .tk-toggler {
-    border-color: rgba(255, 255, 255, 0.3) !important;
+    border: 2px solid var(--tk-yellow) !important;
+    background: transparent;
+    padding: 0.5rem;
 }
+
+.tk-toggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23FFE600' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
 .tk-toggler:focus {
-    box-shadow: 0 0 0 3px rgba(255, 230, 0, 0.25) !important;
-}
-.tk-toggler-icon {
-    filter: invert(1);
+    box-shadow: 0 0 0 3px rgba(255, 230, 0, 0.3);
+    outline: none;
 }
 
 /* Menú móvil */
 @media (max-width: 991px) {
-    :root { --tk-navbar-h: 70px; }
-    .tk-logo-box { width: 44px; height: 44px; }
-    .tk-logo-text { font-size: 1.3rem; }
-    .tk-brand-text { font-size: 1.1rem; }
     .tk-navbar .navbar-collapse {
         background: rgba(18, 18, 18, 0.98);
-        border-top: 1px solid rgba(255, 255, 255, 0.1);
-        border-radius: 0 0 16px 16px;
+        backdrop-filter: blur(12px);
+        border-radius: 16px;
         padding: 1rem;
         margin-top: 0.5rem;
+        border: 1px solid rgba(255, 230, 0, 0.2);
     }
-    .tk-nav-link { text-align: center; padding: 0.7rem !important; }
+    
+    .tk-nav-link {
+        text-align: center;
+        padding: 0.8rem !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .tk-nav-link:last-child {
+        border-bottom: none;
+    }
+    
+    /* Botón contáctanos en móvil */
+    .navbar-nav .tk-btn-yellow {
+        margin-top: 0.5rem;
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
 }
 
+/* Grid de servicios en móvil */
 @media (max-width: 576px) {
-    :root { --tk-navbar-h: 62px; }
-    .tk-logo-box { width: 38px; height: 38px; }
-    .tk-logo-text { font-size: 1.1rem; }
-    .tk-brand-text { font-size: 0.9rem; }
+    .tk-service-card {
+        padding: 1.2rem;
+    }
+    
+    .tk-service-title {
+        font-size: 1rem;
+    }
+    
+    .tk-service-desc {
+        font-size: 0.8rem;
+    }
+    
+    .tk-service-items li {
+        font-size: 0.75rem;
+    }
+    
+    /* Filtros en móvil */
+    .tk-filter-bar {
+        gap: 0.5rem;
+    }
+    
+    .tk-filter-btn {
+        padding: 0.3rem 0.8rem;
+        font-size: 0.7rem;
+    }
+    
+    /* Tarjetas de equipo */
+    .tk-team-card {
+        padding: 1.2rem;
+    }
+    
+    .tk-team-name {
+        font-size: 1rem;
+    }
+    
+    /* Contacto */
+    .tk-contact-card {
+        padding: 1.2rem;
+    }
+
+    .tk-hero-cta {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .tk-hero-cta .btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .tk-btn-whatsapp.btn-lg,
+    .tk-btn-yellow.btn-lg {
+        width: 100%;
+        text-align: center;
+    }
 }
-
-
 /* ============================================================
    FONDOS CON IMAGEN LOCAL + OVERLAY OSCURO
    ============================================================ */
@@ -389,11 +497,22 @@ img { max-width: 100%; display: block; }
 
 /* Opcional: si quieres quitar el parallax en móviles (mejor rendimiento) */
 @media (max-width: 768px) {
-    .tk-hero,
-    .tk-services-section,
-    .tk-process-section,
-    .tk-cta-section {
-        background-attachment: scroll;
+    section {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+    
+    .tk-section-title {
+        font-size: 1.6rem;
+    }
+    
+    .tk-section-subtitle {
+        font-size: 0.85rem;
+    }
+    
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
     }
 }
 
@@ -1270,10 +1389,10 @@ img { max-width: 100%; display: block; }
     font-size: 0.85rem;
 }
 
-
 /* ============================================================
-   PORTAFOLIO
+   PORTAFOLIO (versión limpia y con espaciado mejorado)
    ============================================================ */
+
 .tk-portfolio-card {
     background: var(--tk-dark-card);
     border: 1px solid var(--tk-dark-border);
@@ -1298,6 +1417,7 @@ img { max-width: 100%; display: block; }
     height: 3px;
     background: var(--tk-yellow);
 }
+
 .tk-portfolio-featured-badge {
     position: absolute;
     top: 0.8rem;
@@ -1313,8 +1433,9 @@ img { max-width: 100%; display: block; }
     border-radius: 100px;
     z-index: 1;
 }
+
 .tk-portfolio-icon-wrap {
-    padding: 1.8rem;
+    padding: 1.8rem 1.5rem;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1331,6 +1452,7 @@ img { max-width: 100%; display: block; }
     font-size: 2rem;
     color: var(--tk-yellow);
 }
+
 .tk-portfolio-badge {
     display: inline-block;
     font-family: var(--tk-font-title);
@@ -1338,44 +1460,75 @@ img { max-width: 100%; display: block; }
     font-weight: 600;
     letter-spacing: 0.07em;
     text-transform: uppercase;
-    padding: 0.2rem 0.7rem;
+    padding: 0.25rem 0.8rem;
     border-radius: 100px;
-    margin: 0.8rem 1.2rem 0.3rem;
+    margin: 0.8rem 1.5rem 0.3rem;
 }
 .tk-badge-gold {
     background: rgba(255, 230, 0, 0.1);
     color: var(--tk-yellow);
     border: 1px solid rgba(255, 230, 0, 0.2);
 }
+.tk-badge-blue {
+    background: rgba(0, 150, 255, 0.1);
+    color: #3b82f6;
+    border: 1px solid rgba(59,130,246,0.2);
+}
+.tk-badge-gray {
+    background: rgba(255,255,255,0.05);
+    color: var(--tk-text-gray);
+    border: 1px solid var(--tk-dark-border);
+}
+
+.tk-portfolio-body {
+    padding: 0 1.5rem 1.2rem;
+    flex-grow: 1;
+}
 .tk-portfolio-title {
-    font-size: 1.05rem;
+    font-size: 1.2rem;
+    font-weight: 700;
     color: var(--tk-text-white);
-    margin-bottom: 0.25rem;
+    margin-bottom: 0.5rem;
 }
 .tk-portfolio-subtitle {
-    font-size: 0.75rem;
+    font-size: 0.85rem;
     color: var(--tk-text-gray);
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.8rem;
 }
 .tk-portfolio-desc {
     font-size: 0.85rem;
     color: var(--tk-text-offwhite);
     line-height: 1.6;
-    margin-bottom: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.tk-portfolio-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.5rem 0 0.2rem;
 }
 .tk-tag {
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid var(--tk-dark-border);
     color: var(--tk-text-gray);
     font-size: 0.7rem;
-    padding: 0.15rem 0.55rem;
+    padding: 0.25rem 0.7rem;
     border-radius: 4px;
+    transition: var(--tk-transition);
 }
-.tk-portfolio-footer {
-    padding: 0.8rem 1.2rem 1rem;
-    border-top: 1px solid var(--tk-dark-border);
+.tk-tag:hover {
+    border-color: var(--tk-yellow);
+    color: var(--tk-yellow);
 }
 
+.tk-portfolio-footer {
+    padding: 1rem 1.5rem 1.2rem;
+    border-top: 1px solid var(--tk-dark-border);
+}
+.tk-portfolio-footer .tk-service-btn {
+    font-size: 0.85rem;
+}
 
 /* ============================================================
    TECH GRID
@@ -1453,18 +1606,343 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 576px) {
+    .tk-hero-cta {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .tk-hero-cta .btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
     .tk-hero-title {
         font-size: 1.8rem;
     }
-    .tk-stat-number {
-        font-size: 1.8rem;
+    
+    .tk-hero-subtitle {
+        font-size: 0.9rem;
     }
-    .tk-page-hero {
-        min-height: 220px;
+    
+    .tk-hero-pills {
+        justify-content: center;
+    }
+    
+    /* Ajuste de stats en móvil */
+    .tk-stat-card {
+        padding: 1rem 0.5rem;
+    }
+    
+    .tk-stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .tk-stat-label {
+        font-size: 0.65rem;
     }
 }
+
 
 /* Utilidades */
 .z-2 {
     z-index: 2;
+}
+
+/* ===== TARJETAS DE EQUIPO (GRID) ===== */
+.tk-team-card {
+    background: var(--tk-dark-card);
+    border: 1px solid var(--tk-dark-border);
+    border-radius: var(--tk-r-lg);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: var(--tk-transition);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* === Fotos del equipo === */
+.tk-team-avatar-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.2rem;
+}
+
+.tk-team-photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--tk-yellow);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tk-team-card:hover .tk-team-photo {
+    transform: scale(1.05);
+    box-shadow: 0 12px 28px rgba(255, 230, 0, 0.2);
+}
+
+/* Fallback (iniciales) */
+.tk-team-avatar-circle {
+    width: 140px;
+    height: 140px;
+    background: linear-gradient(135deg, var(--tk-yellow), var(--tk-yellow-dark));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.tk-team-avatar-circle span {
+    font-family: var(--tk-font-title);
+    font-size: 3rem;
+    font-weight: 800;
+    color: #000;
+    text-transform: uppercase;
+}
+
+/* Footer responsive mejorado */
+@media (max-width: 767px) {
+    .tk-footer-top {
+        text-align: center;
+    }
+    
+    .tk-footer-desc {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .tk-social-links {
+        justify-content: center;
+    }
+    
+    .tk-footer-contact li {
+        justify-content: center;
+    }
+    
+    .tk-footer-title {
+        text-align: center;
+    }
+    
+    .tk-footer-list {
+        text-align: center;
+    }
+    
+    .tk-footer-list a {
+        justify-content: center;
+    }
+    
+    .tk-footer-bottom {
+        text-align: center;
+    }
+    
+    .tk-footer-bottom .text-md-end {
+        text-align: center !important;
+        margin-top: 0.5rem;
+    }
+}
+
+.tk-team-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--tk-text-white);
+    margin-bottom: 0.3rem;
+}
+
+.tk-team-role {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--tk-yellow);
+    margin-bottom: 1rem;
+}
+
+.tk-team-bio {
+    font-size: 0.85rem;
+    color: var(--tk-text-gray);
+    line-height: 1.6;
+    margin-bottom: 1.2rem;
+    flex-grow: 1;
+}
+
+.tk-team-contact {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.tk-contact-icon {
+    width: 38px;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--tk-text-offwhite);
+    font-size: 1rem;
+    transition: var(--tk-transition);
+    border: 1px solid var(--tk-dark-border);
+}
+
+.tk-contact-icon:hover {
+    background: var(--tk-yellow);
+    color: #000;
+    transform: translateY(-3px);
+    border-color: var(--tk-yellow);
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .tk-team-avatar-circle {
+        width: 100px;
+        height: 100px;
+    }
+    .tk-team-avatar-circle span {
+        font-size: 2.2rem;
+    }
+    .tk-team-name {
+        font-size: 1.1rem;
+    }
+}
+
+/* Mejoras de rendimiento */
+.tk-service-card, .tk-process-card, .tk-value-card, .tk-portfolio-card, .tk-team-card,
+.tk-btn-gold, .tk-btn-yellow, .tk-btn-whatsapp {
+    will-change: transform;
+    backface-visibility: hidden;
+    -webkit-font-smoothing: subpixel-antialiased;
+}
+
+/* Evitar flickering en hover */
+.tk-service-card:hover, .tk-process-card:hover, .tk-portfolio-card:hover {
+    transform: translateY(-6px);
+}
+
+/* ============================================================
+   ICONOS CON COLORES ORIGINALES (SOCIAL MEDIA)
+   ============================================================ */
+.tk-social-btn[title="WhatsApp"] i {
+    color: #25D366 !important;
+    transition: all 0.3s ease;
+}
+
+
+/* Email (Outlook/Gmail) - Azul corporativo */
+.tk-social-btn[title="Email"] i,
+.tk-contact-icon[title="Email"] i,
+a[href^="mailto:"] i,
+.btn-outline-light i.bi-envelope-fill {
+    color: #0072C6 !important;
+    transition: color 0.3s ease;
+}
+
+/* Instagram - Gradiente rosa/violeta */
+.tk-social-btn[title="Instagram"] i,
+.tk-contact-icon[title="Instagram"] i,
+a[href*="instagram.com"] i {
+    background: radial-gradient(circle at 30% 110%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent !important;
+    transition: all 0.3s ease;
+}
+
+/* Teléfono - Verde azulado */
+.tk-contact-icon[title="Teléfono"] i,
+a[href^="tel:"] i {
+    color: #34B7F1 !important;
+}
+
+/* Facebook - Azul original */
+.tk-social-btn[title="Facebook"] i,
+a[href*="facebook.com"] i {
+    color: #1877F2 !important;
+}
+
+/* Twitter/X - Negro o azul */
+.tk-social-btn[title="Twitter"] i,
+a[href*="twitter.com"] i {
+    color: #000000 !important;
+}
+
+/* LinkedIn - Azul profesional */
+.tk-social-btn[title="LinkedIn"] i,
+a[href*="linkedin.com"] i {
+    color: #0077B5 !important;
+}
+
+/* YouTube - Rojo */
+.tk-social-btn[title="YouTube"] i,
+a[href*="youtube.com"] i {
+    color: #FF0000 !important;
+}
+
+/* GitHub - Gris oscuro */
+.tk-social-btn[title="GitHub"] i,
+a[href*="github.com"] i {
+    color: #333333 !important;
+}
+
+/* Hover efectos - mantener brillo pero respetando color */
+.tk-social-btn:hover i,
+.tk-contact-icon:hover i {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
+
+/* Para los enlaces en footer que tienen el icono dentro del texto */
+.tk-footer-contact i.bi-whatsapp {
+    color: #25D366 !important;
+}
+.tk-footer-contact i.bi-envelope-fill {
+    color: #0072C6 !important;
+}
+.tk-footer-contact i.bi-instagram {
+    background: radial-gradient(circle at 30% 110%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent !important;
+}
+.tk-footer-contact i.bi-geo-alt-fill {
+    color: #34B7F1 !important;
+}
+
+/* Botón amarillo consistente */
+.tk-btn-yellow {
+    background: var(--tk-yellow);
+    color: #000 !important;
+    border: none;
+    font-family: var(--tk-font-title);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    border-radius: var(--tk-r);
+    padding: 0.6rem 1.4rem;
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tk-btn-yellow i {
+    color: #000 !important;
+}
+
+.tk-btn-yellow:hover {
+    background: var(--tk-yellow-light);
+    transform: translateY(-2px);
+    color: #000 !important;
+}
+
+.tk-btn-yellow.btn-lg {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
 }

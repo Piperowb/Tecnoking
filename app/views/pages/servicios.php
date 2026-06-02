@@ -164,8 +164,8 @@
         <h2 class="tk-cta-title">¿No encontraste lo que buscabas?</h2>
         <p class="tk-cta-sub">Contáctanos directamente — si hay solución tecnológica, TecnoKing te la da</p>
         <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
-            <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank" class="btn tk-btn-gold btn-lg">
-                <i class="bi bi-whatsapp me-2"></i><?= SITE_PHONE ?>
+            <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank" class="btn tk-btn-whatsapp btn-lg">
+                <i class="bi bi-whatsapp"></i> WhatsApp
             </a>
             <a href="mailto:<?= SITE_EMAIL ?>" class="btn tk-btn-outline-light btn-lg">
                 <i class="bi bi-envelope-fill me-2"></i>Enviar Email

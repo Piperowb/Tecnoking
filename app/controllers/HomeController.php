@@ -10,7 +10,7 @@ class HomeController extends Controller
     {
         // Datos para la vista principal
         $data = [
-            'pageTitle'    => 'TecnoKing - Servicio Especializado en Tecnología',
+            'pageTitle'    => 'TecnoKing',
             'metaDesc'     => 'Expertos en mantenimiento de equipos, desarrollo de software, instalación y asesoría tecnológica en Cali, Colombia.',
             'activeMenu'   => 'inicio',
             'heroServices' => ServiceModel::getHeroServices(),
