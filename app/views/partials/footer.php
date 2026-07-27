@@ -14,18 +14,22 @@
                         desarrollo y soporte técnico en Cali, Colombia.
                     </p>
                     <div class="tk-social-links mt-3">
-                        <a href="https://instagram.com/<?= SITE_INSTAGRAM ?>" target="_blank"
-                           class="tk-social-btn" title="Instagram">
-                            <i class="bi bi-instagram"></i>
-                        </a>
-                        <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank"
-                           class="tk-social-btn" title="WhatsApp">
-                            <i class="bi bi-whatsapp"></i>
-                        </a>
-                        <a href="mailto:<?= SITE_EMAIL ?>" class="tk-social-btn" title="Email">
-                            <i class="bi bi-envelope-fill"></i>
-                        </a>
-                    </div>
+    <a href="https://instagram.com/<?= SITE_INSTAGRAM ?>" target="_blank"
+       class="tk-social-btn" title="Instagram">
+        <i class="bi bi-instagram"></i>
+    </a>
+    <a href="https://wa.me/57<?= SITE_PHONE ?>" target="_blank"
+       class="tk-social-btn" title="WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+    <a href="mailto:<?= SITE_EMAIL ?>" class="tk-social-btn" title="Email" target="_blank">
+        <i class="bi bi-envelope-fill"></i>
+    </a>
+    <a href="https://www.tiktok.com/@tecnoking.ing?_r=1&_t=ZS-98J3mqYPEQu" target="_blank"
+       class="tk-social-btn" title="TikTok">
+        <i class="bi bi-tiktok"></i>
+    </a>
+</div>
                 </div>
 
                 <!-- Columna Servicios -->
@@ -63,11 +67,11 @@
                         </li>
                         <li>
                             <i class="bi bi-envelope-fill text-yellow"></i>
-                            <a href="mailto:<?= SITE_EMAIL ?>"><?= SITE_EMAIL ?></a>
+                            <a href="mailto:<?= SITE_EMAIL ?>" target="_blank"><?= SITE_EMAIL ?></a>
                         </li>
                         <li>
-                            <i class="bi bi-envelope-fill text-yellow"></i>
-                            <a href="mailto:<?= SITE_EMAIL_ALT ?>"><?= SITE_EMAIL_ALT ?></a>
+                            <i class="bi bi-tiktok text-yellow"></i>
+                            <a href="https://www.tiktok.com/@tecnoking.ing?_r=1&_t=ZS-98J3mqYPEQu" target="_blank">@tecnoking.ing</a>
                         </li>
                         <li>
                             <i class="bi bi-instagram text-yellow"></i>
